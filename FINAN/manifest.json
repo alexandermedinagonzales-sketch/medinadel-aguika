@@ -1,0 +1,20 @@
+{
+  "name": "Finanzas Familia Medina del Águila",
+  "short_name": "Finanzas Medina",
+  "description": "Control de cuentas, gastos, ingresos, ahorros y deudas del hogar Familia Medina del Águila en Soles (PEN).",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6fb",
+  "theme_color": "#3b82f6",
+  "lang": "es-PE",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="55%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#eef2ff" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="115" fill="url(#bg)"/>
+  <!-- Casa estilizada -->
+  <path d="M256 96L108 214h42v172c0 16 13 28 28 28h156c15 0 28-12 28-28V214h42L256 96z" fill="url(#card)"/>
+  <!-- Símbolo S/ en el centro -->
+  <text x="256" y="315" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="112" fill="#3b82f6" text-anchor="middle">S/</text>
+  <!-- Iniciales M & A -->
+  <rect x="176" y="346" width="160" height="36" rx="18" fill="#ede9fe"/>
+  <text x="256" y="370" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="20" fill="#6d28d9" text-anchor="middle">MEDINA · DEL ÁGUILA</text>
+</svg>
